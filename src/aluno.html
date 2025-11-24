@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NCS - Aluno</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container card">
+    <h1>NCS</h1>
+    <h2>Olá, seja bem-vindo ao medidor de lixo</h2>
+
+    <div class="chart-container">
+      <canvas id="barChart"></canvas>
+    </div>
+
+    <div class="chart-container">
+      <canvas id="pieChart"></canvas>
+    </div>
+
+    <p class="quote">"O lixo não fala, mas revela a educação que você tem".</p>
+    <a href="login.html" class="link-entrar">Sair</a>
+  </div>
+
+  <script>
+    const ctxBar = document.getElementById('barChart').getContext('2d');
+    new Chart(ctxBar, {
+      type: 'bar',
+      data: {
+        labels: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex'],
+        datasets: [{
+          label: 'Salas',
+          data: [5,7,3,6,4],
+          backgroundColor: '#26aeb4'
+        }]
+      },
+      options: { responsive: true, plugins: { legend: { display: false } } }
+    });
+
+    const ctxPie = document.getElementById('pieChart').getContext('2d');
+    new Chart(ctxPie, {
+      type: 'pie',
+      data: {
+        labels: ['Salas', 'Banheiros', 'Pátio', 'Informática'],
+        datasets: [{
+          data: [40,25,20,15],
+          backgroundColor: ['#26aeb4','#ffcc00','#ff5733','#8e44ad']
+        }]
+      },
+      options: { responsive: true, plugins: { legend: { display: true } } }
+    });
+  </script>
+</body>
+</html>
+
+<script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-app-compat.js";></script>
+<script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-auth-compat.js";></script>
+<script>
+  const firebaseConfig = {
+    apiKey: "AIzaSyDwkhf5sfTqRN_EJbvMJNULbl_-JKsq_DM",
+    authDomain: "medidor-de-lixo.firebaseapp.com",
+    projectId: "medidor-de-lixo",
+    storageBucket: "medidor-de-lixo.firebasestorage.app",
+    messagingSenderId: "31899669806",
+    appId: "1:31899669806:web:f3899bac85d57275af56bf",
+    measurementId: "G-E8QZBCXS0D"
+  };
+ 
+  firebase.initializeApp(firebaseConfig);
+ 
+  firebase.auth().signInWithEmailAndPassword("00001099448748sp@al.educacao.gov.br", "Cc12345678@").then(response => {
+    console.log('sucesso', response)
+  }).catch(error => {
+    console.log('erro', error)
+  });
+  console.log('depois')
+</script>
+ 
+ 
+</html>

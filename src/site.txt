@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NCS - Medidor de Lixo</title>
+<!-- Font Awesome para os ícones -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('FUNDODEEXEMPLO.png') no-repeat center center fixed;
+      background-size: cover;
+    }
+ 
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: rgba(192, 192, 192, 0.5); /* cinza transparente nas laterais */
+    }
+ 
+    .login-box {
+      background: #e6f2ff;
+      padding: 25px;
+      border-radius: 5px;
+      width: 320px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+ 
+    .logo {
+      background-color: #40c4d7;
+      text-align: center;
+      padding: 15px;
+      color: white;
+    }
+ 
+    .logo h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+ 
+    .logo p {
+      margin: 0;
+      font-size: 14px;
+      letter-spacing: 2px;
+    }
+ 
+    .login-box h2 {
+      font-size: 18px;
+      margin: 15px 0;
+      color: #000;
+    }
+ 
+    .login-box p {
+      font-size: 14px;
+      color: #252555;
+      margin-bottom: 15px;
+    }
+ 
+    .input-box {
+      position: relative;
+      margin-bottom: 15px;
+    }
+ 
+    .input-box input {
+      width: 100%;
+      padding: 10px 35px;
+      border: none;
+      background: #ddd;
+      border-radius: 3px;
+      font-size: 14px;
+    }
+ 
+    .input-box i {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #444;
+    }
+ 
+    .input-box .toggle {
+      right: 10px;
+      left: auto;
+      cursor: pointer;
+    }
+ 
+    .checkbox {
+      display: flex;
+      align-items: center;
+      font-size: 13px;
+      margin: 10px 0;
+    }
+ 
+    .checkbox input {
+      margin-right: 5px;
+    }
+ 
+    .links {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      margin-top: 10px;
+    }
+ 
+    .links a {
+      color: #000;
+      text-decoration: none;
+    }
+ 
+    .btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 20px;
+    }
+ 
+    .btn button {
+      background: #40c4d7;
+      border: none;
+      color: white;
+      font-size: 16px;
+      padding: 10px 25px;
+      border-radius: 3px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+ 
+    .btn button:hover {
+      background: #35a9ba;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="login-box">
+<div class="logo">
+<h1>NCS</h1>
+<p>MEDIDOR DE LIXO</p>
+</div>
+<h2>Bem vindo ao site de lixo da sua escola NCS!</h2>
+<p>Faça seu login colocando “aluno01” ou “funcionario01”</p>
+ 
+      <div class="input-box">
+<i class="fa fa-user"></i>
+<input type="text" placeholder="aluno01 funcionario01">
+</div>
+ 
+      <div class="input-box">
+<i class="fa fa-key"></i>
+<input type="password" placeholder="Senha">
+<i class="fa fa-eye toggle"></i>
+</div>
+ 
+      <div class="checkbox">
+<input type="checkbox"> <label> NÃO SOU UM ROBÔ</label>
+</div>
+ 
+      <div class="links">
+<a href="#">ESQUECI MINHA SENHA</a>
+</div>
+ 
+      <div class="btn">
+<button><i class="fa fa-sign-in-alt"></i> ENTRAR</button>
+</div>
+</div>
+</div>
+</body>
+</html>
